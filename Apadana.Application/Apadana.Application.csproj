@@ -8,6 +8,11 @@
 
 	<ItemGroup>
 		<PackageReference Include="Keycloak.Net.Core" Version="1.0.38" />
+		<PackageReference Include="RadenoorNuGets" Version="3.1.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\Apadana.Infrastructure\Apadana.Infrastructure.csproj" />
 	</ItemGroup>
 
 </Project>
