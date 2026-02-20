@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Application/">
+    <Project Path="Apadana.Api/Apadana.Api.csproj" Id="0fb73abf-a246-409c-9262-e7ab1f3b3b7f" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Apadana.Application/Apadana.Application.csproj" Id="033a43ea-44b7-4307-86f0-a0bea37b4f3e" />
+    <Project Path="Apadana.Infrastructure/Apadana.Infrastructure.csproj" Id="a9a0fed8-a12a-4c11-998d-4fc856b0f4e5" />
+  </Folder>
+</Solution>
